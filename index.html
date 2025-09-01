@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tesis Rafi</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+
+        h1 {
+            font-size: 48px;
+            color: #333;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+<h1>Tesis Rafi</h1>
+
+<script>
+    // Links hardcodeados - cambiar por los que necesites
+    const linkA = 'https://docs.google.com/forms/d/e/1FAIpQLSec8wSE6f9SCK0SqcdO6hY1JJEew81GWH0WZbGs5OsT0jfBwA/viewform?usp=header';
+    const linkB = 'https://docs.google.com/forms/d/e/1FAIpQLScSIssl-X6p7s3AVEA5PVQnh0EjneCQkvmPha2jxy23z3YMPg/viewform?usp=header';
+
+    // Redirección automática después de 1 segundo
+    setTimeout(() => {
+        const links = [linkA, linkB];
+        const randomLink = links[Math.floor(Math.random() * links.length)];
+        window.location.href = randomLink;
+    }, 1000);
+</script>
+</body>
+</html>
